@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T10:56:32.039039+08:00",
+  "last_updated": "2026-12-19T10:52:46.252279+08:00",
   "source_url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-processing-times/global-visa-processing-times",
   "visa_count": 74,
   "visas": [
@@ -11,7 +11,7 @@
       "processing_time_90_percent": "22 Months",
       "percent_50_days": "315",
       "percent_90_days": "662",
-      "query_date": "2026-12-18T10:55:47.812902+08:00"
+      "query_date": "2026-12-19T10:52:06.804384+08:00"
     },
     {
       "visa_type": "Business Innovation and Investment (Permanent) visa (subclass 888)",
@@ -21,7 +21,7 @@
       "processing_time_90_percent": "11 Months",
       "percent_50_days": "294",
       "percent_90_days": "350",
-      "query_date": "2026-12-18T10:55:48.475536+08:00"
+      "query_date": "2026-12-19T10:52:07.311162+08:00"
     },
     {
       "visa_type": "Business Innovation and Investment (Permanent) visa (subclass 888)",
@@ -31,7 +31,7 @@
       "processing_time_90_percent": "6 Months",
       "percent_50_days": "124",
       "percent_90_days": "182",
-      "query_date": "2026-12-18T10:55:49.052958+08:00"
+      "query_date": "2026-12-19T10:52:07.819482+08:00"
     },
     {
       "visa_type": "Business Innovation and Investment (Permanent) visa (subclass 888)",
@@ -41,7 +41,7 @@
       "processing_time_90_percent": "10 Months",
       "percent_50_days": "139",
       "percent_90_days": "305",
-      "query_date": "2026-12-18T10:55:49.648014+08:00"
+      "query_date": "2026-12-19T10:52:08.331375+08:00"
     },
     {
       "visa_type": "Business Innovation and Investment (Provisional) visa (subclass 188)",
@@ -51,7 +51,7 @@
       "processing_time_90_percent": "11 Months",
       "percent_50_days": "270",
       "percent_90_days": "342",
-      "query_date": "2026-12-18T10:55:50.230939+08:00"
+      "query_date": "2026-12-19T10:52:08.910906+08:00"
     },
     {
       "visa_type": "Business Talent visa (subclass 132)",
@@ -61,7 +61,7 @@
       "processing_time_90_percent": "70 Months",
       "percent_50_days": "2035",
       "percent_90_days": "2130",
-      "query_date": "2026-12-18T10:55:50.877105+08:00"
+      "query_date": "2026-12-19T10:52:09.483339+08:00"
     },
     {
       "visa_type": "Child visa (subclass 101)",
@@ -71,7 +71,7 @@
       "processing_time_90_percent": "34 Months",
       "percent_50_days": "687",
       "percent_90_days": "1028",
-      "query_date": "2026-12-18T10:55:51.460867+08:00"
+      "query_date": "2026-12-19T10:52:10.001471+08:00"
     },
     {
       "visa_type": "Child visa (subclass 802)",
@@ -81,7 +81,7 @@
       "processing_time_90_percent": "32 Months",
       "percent_50_days": "596",
       "percent_90_days": "981",
-      "query_date": "2026-12-18T10:55:52.036381+08:00"
+      "query_date": "2026-12-19T10:52:10.571165+08:00"
     },
     {
       "visa_type": "Dependent Child visa (subclass 445)",
@@ -91,7 +91,7 @@
       "processing_time_90_percent": "32 Months",
       "percent_50_days": "764",
       "percent_90_days": "987",
-      "query_date": "2026-12-18T10:55:52.611569+08:00"
+      "query_date": "2026-12-19T10:52:11.098910+08:00"
     },
     {
       "visa_type": "Electronic Travel Authority (subclass 601)",
@@ -101,7 +101,7 @@
       "processing_time_90_percent": "Less than 1 Day",
       "percent_50_days": "1",
       "percent_90_days": "1",
-      "query_date": "2026-12-18T10:55:53.267603+08:00"
+      "query_date": "2026-12-19T10:52:11.658369+08:00"
     },
     {
       "visa_type": "Employer Nomination Scheme (subclass 186)",
@@ -111,7 +111,7 @@
       "processing_time_90_percent": "24 Months",
       "percent_50_days": "593",
       "percent_90_days": "719",
-      "query_date": "2026-12-18T10:55:53.971841+08:00"
+      "query_date": "2026-12-19T10:52:12.269473+08:00"
     },
     {
       "visa_type": "Employer Nomination Scheme (subclass 186)",
@@ -121,7 +121,7 @@
       "processing_time_90_percent": "13 Months",
       "percent_50_days": "324",
       "percent_90_days": "386",
-      "query_date": "2026-12-18T10:55:54.556639+08:00"
+      "query_date": "2026-12-19T10:52:12.814116+08:00"
     },
     {
       "visa_type": "Employer Nomination Scheme (subclass 186)",
@@ -131,7 +131,7 @@
       "processing_time_90_percent": "23 Months",
       "percent_50_days": "509",
       "percent_90_days": "710",
-      "query_date": "2026-12-18T10:55:55.198849+08:00"
+      "query_date": "2026-12-19T10:52:13.331315+08:00"
     },
     {
       "visa_type": "eVisitor visa (subclass 651)",
@@ -141,7 +141,7 @@
       "processing_time_90_percent": "Less than 1 Day",
       "percent_50_days": "1",
       "percent_90_days": "1",
-      "query_date": "2026-12-18T10:55:55.794748+08:00"
+      "query_date": "2026-12-19T10:52:13.843760+08:00"
     },
     {
       "visa_type": "Five Year Resident Return visa (subclass 155)",
@@ -151,7 +151,7 @@
       "processing_time_90_percent": "6 Days",
       "percent_50_days": "1",
       "percent_90_days": "6",
-      "query_date": "2026-12-18T10:55:56.390651+08:00"
+      "query_date": "2026-12-19T10:52:14.363658+08:00"
     },
     {
       "visa_type": "Global Talent visa (subclass 858)",
@@ -161,7 +161,7 @@
       "processing_time_90_percent": "24 Months",
       "percent_50_days": "490",
       "percent_90_days": "728",
-      "query_date": "2026-12-18T10:55:57.038590+08:00"
+      "query_date": "2026-12-19T10:52:14.869380+08:00"
     },
     {
       "visa_type": "Maritime Crew Visa (subclass 988)",
@@ -171,7 +171,7 @@
       "processing_time_90_percent": "1 Day",
       "percent_50_days": "1",
       "percent_90_days": "1",
-      "query_date": "2026-12-18T10:55:57.602843+08:00"
+      "query_date": "2026-12-19T10:52:15.386263+08:00"
     },
     {
       "visa_type": "Medical Treatment visa (subclass 602)",
@@ -181,7 +181,7 @@
       "processing_time_90_percent": "3 Months",
       "percent_50_days": "25",
       "percent_90_days": "103",
-      "query_date": "2026-12-18T10:55:58.204840+08:00"
+      "query_date": "2026-12-19T10:52:15.892373+08:00"
     },
     {
       "visa_type": "National Innovation visa (subclass 858)",
@@ -191,7 +191,7 @@
       "processing_time_90_percent": "4 Months",
       "percent_50_days": "75",
       "percent_90_days": "116",
-      "query_date": "2026-12-18T10:55:58.829967+08:00"
+      "query_date": "2026-12-19T10:52:16.430515+08:00"
     },
     {
       "visa_type": "New Zealand Citizen Family Relationship (Temporary) visa (subclass 461)",
@@ -201,7 +201,7 @@
       "processing_time_90_percent": "7 Months",
       "percent_50_days": "148",
       "percent_90_days": "224",
-      "query_date": "2026-12-18T10:55:59.397419+08:00"
+      "query_date": "2026-12-19T10:52:16.965990+08:00"
     },
     {
       "visa_type": "Orphan Relative visa (subclass 117)",
@@ -211,7 +211,7 @@
       "processing_time_90_percent": "92 Months",
       "percent_50_days": "2163",
       "percent_90_days": "2809",
-      "query_date": "2026-12-18T10:55:59.980855+08:00"
+      "query_date": "2026-12-19T10:52:17.475358+08:00"
     },
     {
       "visa_type": "Partner (Provisional) visa (subclass 309)",
@@ -221,7 +221,7 @@
       "processing_time_90_percent": "31 Months",
       "percent_50_days": "591",
       "percent_90_days": "946",
-      "query_date": "2026-12-18T10:56:00.558123+08:00"
+      "query_date": "2026-12-19T10:52:17.987505+08:00"
     },
     {
       "visa_type": "Partner visa (subclass 100)",
@@ -231,7 +231,7 @@
       "processing_time_90_percent": "19 Months",
       "percent_50_days": "268",
       "percent_90_days": "569",
-      "query_date": "2026-12-18T10:56:01.146722+08:00"
+      "query_date": "2026-12-19T10:52:18.517054+08:00"
     },
     {
       "visa_type": "Partner visa (subclass 801)",
@@ -241,7 +241,7 @@
       "processing_time_90_percent": "19 Months",
       "percent_50_days": "133",
       "percent_90_days": "588",
-      "query_date": "2026-12-18T10:56:01.720441+08:00"
+      "query_date": "2026-12-19T10:52:19.236408+08:00"
     },
     {
       "visa_type": "Partner visa (subclass 820)",
@@ -251,7 +251,7 @@
       "processing_time_90_percent": "29 Months",
       "percent_50_days": "645",
       "percent_90_days": "895",
-      "query_date": "2026-12-18T10:56:02.387928+08:00"
+      "query_date": "2026-12-19T10:52:19.746653+08:00"
     },
     {
       "visa_type": "Permanent Residence (Skilled Regional) (subclass 191)",
@@ -261,7 +261,7 @@
       "processing_time_90_percent": "10 Months",
       "percent_50_days": "245",
       "percent_90_days": "313",
-      "query_date": "2026-12-18T10:56:03.017980+08:00"
+      "query_date": "2026-12-19T10:52:20.256234+08:00"
     },
     {
       "visa_type": "Prospective Marriage visa (subclass 300)",
@@ -271,7 +271,7 @@
       "processing_time_90_percent": "33 Months",
       "percent_50_days": "675",
       "percent_90_days": "1000",
-      "query_date": "2026-12-18T10:56:03.641530+08:00"
+      "query_date": "2026-12-19T10:52:20.761943+08:00"
     },
     {
       "visa_type": "Skilled - Independent visa (subclass 189)",
@@ -281,7 +281,7 @@
       "processing_time_90_percent": "10 Months",
       "percent_50_days": "101",
       "percent_90_days": "315",
-      "query_date": "2026-12-18T10:56:04.242429+08:00"
+      "query_date": "2026-12-19T10:52:21.269031+08:00"
     },
     {
       "visa_type": "Skilled - Independent visa (subclass 189)",
@@ -291,7 +291,7 @@
       "processing_time_90_percent": "71 Months",
       "percent_50_days": "1713",
       "percent_90_days": "2161",
-      "query_date": "2026-12-18T10:56:04.825262+08:00"
+      "query_date": "2026-12-19T10:52:21.778671+08:00"
     },
     {
       "visa_type": "Skilled - Nominated visa (subclass 190)",
@@ -301,7 +301,7 @@
       "processing_time_90_percent": "16 Months",
       "percent_50_days": "220",
       "percent_90_days": "497",
-      "query_date": "2026-12-18T10:56:05.390767+08:00"
+      "query_date": "2026-12-19T10:52:22.610965+08:00"
     },
     {
       "visa_type": "Skilled - Regional visa (subclass 887)",
@@ -311,7 +311,7 @@
       "processing_time_90_percent": "11 Months",
       "percent_50_days": "306",
       "percent_90_days": "341",
-      "query_date": "2026-12-18T10:56:05.982351+08:00"
+      "query_date": "2026-12-19T10:52:23.189181+08:00"
     },
     {
       "visa_type": "Skilled Employer Sponsored Regional (Provisional) visa (subclass 494)",
@@ -321,7 +321,7 @@
       "processing_time_90_percent": "12 Months",
       "percent_50_days": "217",
       "percent_90_days": "362",
-      "query_date": "2026-12-18T10:56:06.666652+08:00"
+      "query_date": "2026-12-19T10:52:23.771791+08:00"
     },
     {
       "visa_type": "Skilled Employer Sponsored Regional (Provisional) visa (subclass 494)",
@@ -331,7 +331,7 @@
       "processing_time_90_percent": "13 Months",
       "percent_50_days": "306",
       "percent_90_days": "390",
-      "query_date": "2026-12-18T10:56:07.223101+08:00"
+      "query_date": "2026-12-19T10:52:24.317425+08:00"
     },
     {
       "visa_type": "Skilled Work Regional (Provisional) visa (subclass 491)",
@@ -341,7 +341,7 @@
       "processing_time_90_percent": "21 Months",
       "percent_50_days": "161",
       "percent_90_days": "629",
-      "query_date": "2026-12-18T10:56:07.809991+08:00"
+      "query_date": "2026-12-19T10:52:24.849133+08:00"
     },
     {
       "visa_type": "Skilled Work Regional (Provisional) visa (subclass 491)",
@@ -351,7 +351,7 @@
       "processing_time_90_percent": "7 Months",
       "percent_50_days": "110",
       "percent_90_days": "208",
-      "query_date": "2026-12-18T10:56:08.394881+08:00"
+      "query_date": "2026-12-19T10:52:25.358595+08:00"
     },
     {
       "visa_type": "Skills In Demand visa (482)",
@@ -361,7 +361,7 @@
       "processing_time_90_percent": "8 Months",
       "percent_50_days": "172",
       "percent_90_days": "244",
-      "query_date": "2026-12-18T10:56:09.027529+08:00"
+      "query_date": "2026-12-19T10:52:25.939553+08:00"
     },
     {
       "visa_type": "Skills In Demand visa (482)",
@@ -371,7 +371,7 @@
       "processing_time_90_percent": "9 Months",
       "percent_50_days": "104",
       "percent_90_days": "285",
-      "query_date": "2026-12-18T10:56:09.746449+08:00"
+      "query_date": "2026-12-19T10:52:26.537973+08:00"
     },
     {
       "visa_type": "Skills In Demand visa (482)",
@@ -381,7 +381,7 @@
       "processing_time_90_percent": "3 Months",
       "percent_50_days": "59",
       "percent_90_days": "96",
-      "query_date": "2026-12-18T10:56:10.334092+08:00"
+      "query_date": "2026-12-19T10:52:27.052943+08:00"
     },
     {
       "visa_type": "Skills In Demand visa (482)",
@@ -391,7 +391,7 @@
       "processing_time_90_percent": "7 months",
       "percent_50_days": "24",
       "percent_90_days": "203",
-      "query_date": "2026-12-18T10:56:11.311505+08:00"
+      "query_date": "2026-12-19T10:52:27.806866+08:00"
     },
     {
       "visa_type": "Skills In Demand visa (482)",
@@ -401,7 +401,7 @@
       "processing_time_90_percent": "49 days",
       "percent_50_days": "19",
       "percent_90_days": "49",
-      "query_date": "2026-12-18T10:56:11.977382+08:00"
+      "query_date": "2026-12-19T10:52:28.334155+08:00"
     },
     {
       "visa_type": "Sponsored Parent (Temporary)  (subclass 870)",
@@ -411,7 +411,7 @@
       "processing_time_90_percent": "9 Months",
       "percent_50_days": "207",
       "percent_90_days": "275",
-      "query_date": "2026-12-18T10:56:12.630701+08:00"
+      "query_date": "2026-12-19T10:52:28.879500+08:00"
     },
     {
       "visa_type": "Sponsored Parent (Temporary) visa (subclass 870)",
@@ -421,7 +421,7 @@
       "processing_time_90_percent": "4 months",
       "percent_50_days": "99",
       "percent_90_days": "114",
-      "query_date": "2026-12-18T10:56:13.209981+08:00"
+      "query_date": "2026-12-19T10:52:29.384750+08:00"
     },
     {
       "visa_type": "Student Guardian visa (subclass 590)",
@@ -431,7 +431,7 @@
       "processing_time_90_percent": "8 Months",
       "percent_50_days": "33",
       "percent_90_days": "241",
-      "query_date": "2026-12-18T10:56:13.782868+08:00"
+      "query_date": "2026-12-19T10:52:29.893096+08:00"
     },
     {
       "visa_type": "Student visa (subclass 500)",
@@ -441,7 +441,7 @@
       "processing_time_90_percent": "48 Days",
       "percent_50_days": "6",
       "percent_90_days": "48",
-      "query_date": "2026-12-18T10:56:14.663133+08:00"
+      "query_date": "2026-12-19T10:52:30.398916+08:00"
     },
     {
       "visa_type": "Student visa (subclass 500)",
@@ -451,7 +451,7 @@
       "processing_time_90_percent": "3 Months",
       "percent_50_days": "32",
       "percent_90_days": "97",
-      "query_date": "2026-12-18T10:56:15.239379+08:00"
+      "query_date": "2026-12-19T10:52:30.902442+08:00"
     },
     {
       "visa_type": "Student visa (subclass 500)",
@@ -461,7 +461,7 @@
       "processing_time_90_percent": "57 Days",
       "percent_50_days": "16",
       "percent_90_days": "57",
-      "query_date": "2026-12-18T10:56:15.805870+08:00"
+      "query_date": "2026-12-19T10:52:31.423445+08:00"
     },
     {
       "visa_type": "Student visa (subclass 500)",
@@ -471,7 +471,7 @@
       "processing_time_90_percent": "7 Months",
       "percent_50_days": "18",
       "percent_90_days": "216",
-      "query_date": "2026-12-18T10:56:16.386914+08:00"
+      "query_date": "2026-12-19T10:52:32.047777+08:00"
     },
     {
       "visa_type": "Student visa (subclass 500)",
@@ -481,7 +481,7 @@
       "processing_time_90_percent": "8 Months",
       "percent_50_days": "212",
       "percent_90_days": "237",
-      "query_date": "2026-12-18T10:56:16.983263+08:00"
+      "query_date": "2026-12-19T10:52:32.698982+08:00"
     },
     {
       "visa_type": "Student visa (subclass 500)",
@@ -491,7 +491,7 @@
       "processing_time_90_percent": "7 Months",
       "percent_50_days": "27",
       "percent_90_days": "223",
-      "query_date": "2026-12-18T10:56:17.550711+08:00"
+      "query_date": "2026-12-19T10:52:33.232418+08:00"
     },
     {
       "visa_type": "Student visa (subclass 500)",
@@ -501,7 +501,7 @@
       "processing_time_90_percent": "9 Days",
       "percent_50_days": "1",
       "percent_90_days": "9",
-      "query_date": "2026-12-18T10:56:18.189501+08:00"
+      "query_date": "2026-12-19T10:52:33.777222+08:00"
     },
     {
       "visa_type": "Temporary Activity visa (subclass 408)",
@@ -511,7 +511,7 @@
       "processing_time_90_percent": "26 Days",
       "percent_50_days": "11",
       "percent_90_days": "26",
-      "query_date": "2026-12-18T10:56:18.755330+08:00"
+      "query_date": "2026-12-19T10:52:34.319235+08:00"
     },
     {
       "visa_type": "Temporary Activity visa (subclass 408)",
@@ -521,7 +521,7 @@
       "processing_time_90_percent": "5 Months",
       "percent_50_days": "121",
       "percent_90_days": "141",
-      "query_date": "2026-12-18T10:56:19.313683+08:00"
+      "query_date": "2026-12-19T10:52:34.853391+08:00"
     },
     {
       "visa_type": "Temporary Activity visa (subclass 408)",
@@ -531,7 +531,7 @@
       "processing_time_90_percent": "10 Months",
       "percent_50_days": "159",
       "percent_90_days": "294",
-      "query_date": "2026-12-18T10:56:19.891084+08:00"
+      "query_date": "2026-12-19T10:52:35.362714+08:00"
     },
     {
       "visa_type": "Temporary Activity visa (subclass 408)",
@@ -541,7 +541,7 @@
       "processing_time_90_percent": "85 Days",
       "percent_50_days": "11",
       "percent_90_days": "85",
-      "query_date": "2026-12-18T10:56:20.497479+08:00"
+      "query_date": "2026-12-19T10:52:35.881527+08:00"
     },
     {
       "visa_type": "Temporary Activity visa (subclass 408)",
@@ -551,7 +551,7 @@
       "processing_time_90_percent": "27 Days",
       "percent_50_days": "8",
       "percent_90_days": "27",
-      "query_date": "2026-12-18T10:56:21.057197+08:00"
+      "query_date": "2026-12-19T10:52:36.398841+08:00"
     },
     {
       "visa_type": "Temporary Activity visa (subclass 408)",
@@ -561,7 +561,7 @@
       "processing_time_90_percent": "50 Days",
       "percent_50_days": "29",
       "percent_90_days": "50",
-      "query_date": "2026-12-18T10:56:21.651845+08:00"
+      "query_date": "2026-12-19T10:52:36.905249+08:00"
     },
     {
       "visa_type": "Temporary Activity visa (subclass 408)",
@@ -571,7 +571,7 @@
       "processing_time_90_percent": "56 Days",
       "percent_50_days": "4",
       "percent_90_days": "56",
-      "query_date": "2026-12-18T10:56:22.205866+08:00"
+      "query_date": "2026-12-19T10:52:37.409209+08:00"
     },
     {
       "visa_type": "Temporary Activity visa (subclass 408)",
@@ -581,7 +581,7 @@
       "processing_time_90_percent": "54 Days",
       "percent_50_days": "15",
       "percent_90_days": "54",
-      "query_date": "2026-12-18T10:56:22.759210+08:00"
+      "query_date": "2026-12-19T10:52:37.930826+08:00"
     },
     {
       "visa_type": "Temporary Graduate visa (subclass 485)",
@@ -591,7 +591,7 @@
       "processing_time_90_percent": "4 Months",
       "percent_50_days": "64",
       "percent_90_days": "122",
-      "query_date": "2026-12-18T10:56:23.330857+08:00"
+      "query_date": "2026-12-19T10:52:38.440320+08:00"
     },
     {
       "visa_type": "Temporary Graduate visa (subclass 485)",
@@ -601,7 +601,7 @@
       "processing_time_90_percent": "3 Months",
       "percent_50_days": "20",
       "percent_90_days": "94",
-      "query_date": "2026-12-18T10:56:23.918226+08:00"
+      "query_date": "2026-12-19T10:52:38.961733+08:00"
     },
     {
       "visa_type": "Temporary Work (International Relations) visa (subclass 403)",
@@ -611,7 +611,7 @@
       "processing_time_90_percent": "37 Days",
       "percent_50_days": "15",
       "percent_90_days": "37",
-      "query_date": "2026-12-18T10:56:24.545857+08:00"
+      "query_date": "2026-12-19T10:52:39.468528+08:00"
     },
     {
       "visa_type": "Temporary Work (International Relations) visa (subclass 403)",
@@ -621,7 +621,7 @@
       "processing_time_90_percent": "4 Months",
       "percent_50_days": "37",
       "percent_90_days": "112",
-      "query_date": "2026-12-18T10:56:25.125332+08:00"
+      "query_date": "2026-12-19T10:52:39.981690+08:00"
     },
     {
       "visa_type": "Temporary Work (International Relations) visa (subclass 403)",
@@ -631,7 +631,7 @@
       "processing_time_90_percent": "3 Months",
       "percent_50_days": "14",
       "percent_90_days": "103",
-      "query_date": "2026-12-18T10:56:25.737787+08:00"
+      "query_date": "2026-12-19T10:52:40.503512+08:00"
     },
     {
       "visa_type": "Temporary Work (International Relations) visa (subclass 403)",
@@ -641,7 +641,7 @@
       "processing_time_90_percent": "25 Days",
       "percent_50_days": "15",
       "percent_90_days": "25",
-      "query_date": "2026-12-18T10:56:26.310823+08:00"
+      "query_date": "2026-12-19T10:52:41.026864+08:00"
     },
     {
       "visa_type": "Temporary Work (International Relations) visa (subclass 403)",
@@ -651,7 +651,7 @@
       "processing_time_90_percent": "3 Months",
       "percent_50_days": "69",
       "percent_90_days": "106",
-      "query_date": "2026-12-18T10:56:26.867676+08:00"
+      "query_date": "2026-12-19T10:52:41.531853+08:00"
     },
     {
       "visa_type": "Temporary Work (Short Stay Activity) visa (subclass 400)",
@@ -661,7 +661,7 @@
       "processing_time_90_percent": "30 days",
       "percent_50_days": "10",
       "percent_90_days": "30",
-      "query_date": "2026-12-18T10:56:27.428940+08:00"
+      "query_date": "2026-12-19T10:52:42.084236+08:00"
     },
     {
       "visa_type": "Three Month Resident Return visa (subclass 157)",
@@ -671,7 +671,7 @@
       "processing_time_90_percent": "59 Days",
       "percent_50_days": "8",
       "percent_90_days": "59",
-      "query_date": "2026-12-18T10:56:28.027646+08:00"
+      "query_date": "2026-12-19T10:52:42.623159+08:00"
     },
     {
       "visa_type": "Training visa (subclass 407)",
@@ -681,7 +681,7 @@
       "processing_time_90_percent": "16 Months",
       "percent_50_days": "310",
       "percent_90_days": "476",
-      "query_date": "2026-12-18T10:56:28.590072+08:00"
+      "query_date": "2026-12-19T10:52:43.184462+08:00"
     },
     {
       "visa_type": "Transit visa (subclass 771)",
@@ -691,7 +691,7 @@
       "processing_time_90_percent": "15 Days",
       "percent_50_days": "3",
       "percent_90_days": "15",
-      "query_date": "2026-12-18T10:56:29.154236+08:00"
+      "query_date": "2026-12-19T10:52:43.702105+08:00"
     },
     {
       "visa_type": "Visitor visa (subclass 600)",
@@ -701,7 +701,7 @@
       "processing_time_90_percent": "34 Days",
       "percent_50_days": "19",
       "percent_90_days": "34",
-      "query_date": "2026-12-18T10:56:29.742075+08:00"
+      "query_date": "2026-12-19T10:52:44.212467+08:00"
     },
     {
       "visa_type": "Visitor visa (subclass 600)",
@@ -711,7 +711,7 @@
       "processing_time_90_percent": "4 Months",
       "percent_50_days": "44",
       "percent_90_days": "133",
-      "query_date": "2026-12-18T10:56:30.326122+08:00"
+      "query_date": "2026-12-19T10:52:44.723545+08:00"
     },
     {
       "visa_type": "Visitor visa (subclass 600)",
@@ -721,7 +721,7 @@
       "processing_time_90_percent": "28 Days",
       "percent_50_days": "7",
       "percent_90_days": "28",
-      "query_date": "2026-12-18T10:56:30.890422+08:00"
+      "query_date": "2026-12-19T10:52:45.230776+08:00"
     },
     {
       "visa_type": "Work and Holiday visa (subclass 462)",
@@ -731,7 +731,7 @@
       "processing_time_90_percent": "4 Months",
       "percent_50_days": "99",
       "percent_90_days": "115",
-      "query_date": "2026-12-18T10:56:31.456810+08:00"
+      "query_date": "2026-12-19T10:52:45.739868+08:00"
     },
     {
       "visa_type": "Working Holiday visa (subclass 417)",
@@ -741,7 +741,7 @@
       "processing_time_90_percent": "3 Months",
       "percent_50_days": "76",
       "percent_90_days": "92",
-      "query_date": "2026-12-18T10:56:32.039013+08:00"
+      "query_date": "2026-12-19T10:52:46.252256+08:00"
     }
   ]
 }
